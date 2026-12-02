@@ -1,6 +1,5 @@
 # C-Programming-CA-LEETCODE
 C Programming CA – LeetCode Problem Solutions
-# BCA First Year – LeetCode Assignment
 
 ## About the Assignment
 
