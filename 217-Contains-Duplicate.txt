@@ -1,0 +1,47 @@
+/*
+Problem 11: Contains Duplicate
+LeetCode Number: 217
+Difficulty: Medium
+
+Problem Sol. Link:
+https://leetcode.com/problems/contains-duplicate/submissions/2207704772/
+
+Problem Statement:
+Check whether an array contains
+any duplicate element.
+
+C Concepts:
+Arrays, Searching
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int containsDuplicate(int* a, int n)
+{
+    int i, j, t;
+
+    for (i = 0; i < n; i++)
+    {
+        for (j = 0; j < n - i - 1; j++)
+        {
+            if (a[j] > a[j + 1])
+            {
+                t = a[j];           // swap kiya
+                a[j] = a[j + 1];
+                a[j + 1] = t;
+            }
+        }
+    }
+
+    for (i = 0; i < n - 1; i++)
+    {
+        if (a[i] == a[i + 1])
+            return(1);              // side-by-side same mile
+    }
+    return(0);
+}
+
+*/

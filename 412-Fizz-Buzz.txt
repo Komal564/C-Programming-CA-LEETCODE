@@ -1,0 +1,79 @@
+/*
+Problem 3: Fizz Buzz
+LeetCode Number: 412
+Difficulty: Easy
+
+Problem Sol. Link:
+https://leetcode.com/problems/fizz-buzz/submissions/2208124028/
+
+Problem Statement:
+Print numbers from 1 to n.
+Print Fizz for multiples of 3,
+Buzz for multiples of 5,
+and FizzBuzz for multiples of both.
+
+C Concepts:
+Loops, If-Else
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+#include <string.h>
+
+char buf[10000][9];             // har answer ki string
+char* ans[10000];
+
+char** fizzBuzz(int n, int* returnSize)
+{
+    int i, j, k, x, len, c3 = 0, c5 = 0;
+
+    *returnSize = n;
+
+    for (i = 1; i <= n; i++)
+    {
+        k = i - 1;
+        c3++;
+        c5++;
+
+        if (c3 == 3 && c5 == 5)
+        {
+            strcpy(buf[k], "FizzBuzz");
+            c3 = 0;
+            c5 = 0;
+        }
+        else if (c3 == 3)
+        {
+            strcpy(buf[k], "Fizz");
+            c3 = 0;
+        }
+        else if (c5 == 5)
+        {
+            strcpy(buf[k], "Buzz");
+            c5 = 0;
+        }
+        else
+        {
+            x = i;
+            len = 0;
+            while (x > 0)           // digits gine
+            {
+                x = x / 10;
+                len++;
+            }
+            buf[k][len] = '\0';
+            x = i;
+            for (j = len - 1; j >= 0; j--)
+            {
+                buf[k][j] = '0' + (x - (x / 10) * 10);   // last digit
+                x = x / 10;
+            }
+        }
+        ans[k] = buf[k];
+    }
+    return(ans);
+}
+
+*/

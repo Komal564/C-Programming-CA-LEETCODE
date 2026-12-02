@@ -1,0 +1,78 @@
+/*
+Problem 15: 3Sum
+LeetCode Number: 15
+Difficulty: Hard
+
+Problem sol. Link:
+https://leetcode.com/problems/3sum/submissions/2208127782/
+
+Problem Statement:
+Find all unique triplets in an array
+whose sum is zero.
+
+C Concepts:
+Arrays, Sorting, Two Pointers
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int rs[200000][3];
+int* rp[200000];
+int cs[200000];
+
+int** threeSum(int* a, int n, int* returnSize, int** returnColumnSizes)
+{
+    int i, j, l, r, s, c = 0, t;
+
+    for (i = 0; i < n - 1; i++)             // bubble sort
+    {
+        for (j = 0; j < n - i - 1; j++)
+        {
+            if (a[j] > a[j + 1])
+            {
+                t = a[j];
+                a[j] = a[j + 1];
+                a[j + 1] = t;
+            }
+        }
+    }
+
+    for (i = 0; i < n - 2; i++)
+    {
+        if (i > 0 && a[i] == a[i - 1])
+            continue;                       // same value skip
+
+        l = i + 1;
+        r = n - 1;
+        while (l < r)
+        {
+            s = a[i] + a[l] + a[r];
+            if (s < 0)
+                l++;
+            else if (s > 0)
+                r--;
+            else
+            {
+                rs[c][0] = a[i];
+                rs[c][1] = a[l];
+                rs[c][2] = a[r];
+                rp[c] = rs[c];
+                cs[c] = 3;
+                c++;
+                l++;
+                r--;
+                while (l < r && a[l] == a[l - 1])
+                    l++;                    // same value skip
+            }
+        }
+    }
+
+    *returnSize = c;
+    *returnColumnSizes = cs;
+    return(rp);
+}
+
+*/

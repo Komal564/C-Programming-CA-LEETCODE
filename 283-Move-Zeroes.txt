@@ -1,0 +1,38 @@
+/*
+Problem 12: Move Zeroes
+LeetCode Number: 283
+Difficulty: Medium
+
+Problem Sol. Link:
+https://leetcode.com/problems/move-zeroes/submissions/2205731841/
+
+Problem Statement:
+Move all zeroes to the end of an array
+while maintaining the order of other elements.
+
+C Concepts:
+Arrays, Two-Pointer Technique
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+void moveZeroes(int* a, int n)
+{
+    int i, j = 0, temp;
+
+    for (i = 0; i < n; i++)
+    {
+        if (a[i] != 0)
+        {
+            temp = a[i];        // a[i] aur a[j] ko swap kiya
+            a[i] = a[j];
+            a[j] = temp;
+            j++;
+        }
+    }
+}
+
+*/

@@ -1,0 +1,50 @@
+/*
+Problem 16: Product of Array Except Self
+LeetCode Number: 238
+Difficulty: Hard
+
+Problem Sol. Link:
+https://leetcode.com/problems/product-of-array-except-self/submissions/2208131659/
+
+Problem Statement:
+Create an array where each element
+is the product of all other elements
+except itself.
+
+C Concepts:
+Arrays, Prefix and Suffix Products
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int b[100000], left[100000], right[100000];
+
+int* productExceptSelf(int* a, int n, int* returnSize)
+{
+    int i;
+
+    *returnSize = n;
+
+    left[0] = 1;                        // prefix: pehle koi number nahi
+    for (i = 1; i < n; i++)
+    {
+        left[i] = left[i - 1] * a[i - 1];
+    }
+
+    right[n - 1] = 1;                   // suffix: baad me koi number nahi
+    for (i = n - 2; i >= 0; i--)
+    {
+        right[i] = right[i + 1] * a[i + 1];
+    }
+
+    for (i = 0; i < n; i++)
+    {
+        b[i] = left[i] * right[i];      // prefix * suffix
+    }
+    return(b);
+}
+
+*/

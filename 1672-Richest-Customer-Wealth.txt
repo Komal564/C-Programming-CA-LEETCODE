@@ -1,0 +1,45 @@
+/*
+Problem 5: Richest Customer Wealth
+LeetCode Number: 1672
+Difficulty: Easy
+
+Problem Sol. Link:
+https://leetcode.com/problems/richest-customer-wealth/submissions/2203712274/
+
+Problem Statement:
+Given a matrix of bank account balances,
+find the customer whose accounts have
+the highest total balance.
+
+C Concepts:
+2D Arrays, Nested Loops
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int maximumWealth(int** accounts, int accountsSize, int* accountsColSize)
+{
+    int i, j;
+    int s;
+    int v = 0;
+
+    for (i = 0; i < accountsSize; i++)
+    {
+        s = 0;
+
+        for (j = 0; j < accountsColSize[i]; j++)
+        {
+            s = s + accounts[i][j];     // ek customer ke sab accounts ka sum
+        }
+
+        if (s >= v)
+            v = s;                      // sabse bada sum 
+    }
+
+    return v;
+}
+
+*/

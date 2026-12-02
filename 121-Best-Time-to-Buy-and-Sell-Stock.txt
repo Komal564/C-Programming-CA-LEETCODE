@@ -1,0 +1,38 @@
+/*
+Problem 10: Best Time to Buy and Sell Stock
+LeetCode Number: 121
+Difficulty: Medium
+
+Problem Sol. Link:
+https://leetcode.com/problems/best-time-to-buy-and-sell-stock/submissions/2204256385/
+
+Problem Statement:
+Given daily stock prices, find the maximum
+profit by buying once and selling later.
+
+C Concepts:
+Arrays, Iteration, Logic
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int maxProfit(int* a, int n)
+{
+    int i, m, p = 0;
+
+    m = a[0];                   // abhi tak ka sabse sasta price
+
+    for (i = 1; i < n; i++)
+    {
+        if (a[i] < m)
+            m = a[i];           // aur sasta price mila
+        else if (a[i] - m > p)
+            p = a[i] - m;       // behtar profit mila
+    }
+    return(p);
+}
+
+*/

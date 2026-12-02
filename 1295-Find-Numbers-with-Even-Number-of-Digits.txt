@@ -1,0 +1,47 @@
+/*
+Problem 7: Find Numbers with Even Number of Digits
+LeetCode Number: 1295
+Difficulty: Easy
+
+Problem Sol Link :
+https://leetcode.com/problems/find-numbers-with-even-number-of-digits/submissions/2204253533/
+
+Problem Statement:
+Count how many numbers in an array
+contain an even number of digits.
+
+C Concepts:
+Loops, Conditions, Arrays
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int findNumbers(int* a, int n)
+{
+    int b[500];                 // har number ke digits yahan store honge
+    int i, x, c = 0;
+
+    for (i = 0; i < n; i++)
+    {
+        x = a[i];
+        b[i] = 0;
+
+        while (x > 0)
+        {
+            x = x / 10;         // last digit hata di
+            b[i]++;             // digit gin liya
+        }
+    }
+
+    for (i = 0; i < n; i++)
+    {
+        if (b[i] == 2 || b[i] == 4 || b[i] == 6)
+            c++;                // even digits wala number mila
+    }
+    return(c);
+}
+
+*/

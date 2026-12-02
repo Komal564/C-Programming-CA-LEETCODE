@@ -1,0 +1,32 @@
+/*
+Problem 2: Convert the Temperature
+LeetCode Number: 2469
+Difficulty: Easy
+
+Problem Sol. Link:
+https://leetcode.com/problems/convert-the-temperature/submissions/2203303143/
+
+Problem Statement:
+Convert a temperature in Celsius into
+Kelvin and Fahrenheit.
+
+C Concepts:
+Variables, Arithmetic, Functions
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+double ans[2];   // function ke bahar (global array)
+
+double* convertTemperature(double celsius, int* returnSize)
+{
+ *returnSize = 2;
+ ans[0] = celsius + 273.15;
+ ans[1] = celsius * 1.80 + 32.00;
+
+ return ans;
+}
+*/

@@ -1,0 +1,37 @@
+/*
+Problem 9: Number of Good Pairs
+LeetCode Number: 1512
+Difficulty: Easy
+
+Problem Sol. Link:
+https://leetcode.com/problems/number-of-good-pairs/submissions/2204255350/
+
+Problem Statement:
+Count pairs of indices where the two
+corresponding array elements are equal.
+
+C Concepts:
+Arrays, Nested Loops
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int numIdenticalPairs(int* a, int n)
+{
+    int i, j, c = 0;
+
+    for (i = 0; i < n; i++)
+    {
+        for (j = i + 1; j < n; j++)
+        {
+            if (a[i] == a[j])
+                c++;            // same values wali pair mili
+        }
+    }
+    return(c);
+}
+
+*/

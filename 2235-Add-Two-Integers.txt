@@ -1,0 +1,30 @@
+/*
+Problem 1: Add Two Integers
+LeetCode Number: 2235
+Difficulty: Easy
+
+Problem Sol. Link:
+https://leetcode.com/problems/add-two-integers/submissions/2204000286/
+
+Problem Statement:
+Write a function that takes two integers
+and returns their sum.
+
+C Concepts:
+Functions, Arithmetic
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+
+    int sum(int x, int y)
+    {
+        int s;
+        s = x + y;
+        return s;
+    }
+
+*/

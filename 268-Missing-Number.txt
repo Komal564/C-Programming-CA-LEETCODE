@@ -1,0 +1,35 @@
+/*
+Problem 14: Missing Number
+LeetCode Number: 268
+Difficulty: Medium
+
+Problem Sol. Link:
+https://leetcode.com/problems/missing-number/submissions/2205733910/
+
+Problem Statement:
+Given numbers from 0 to n with one
+number missing, find the missing number.
+
+C Concepts:
+Arrays, Loops, Arithmetic
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int missingNumber(int* a, int n)
+{
+    int i, s = 0, t;
+
+    t = n * (n + 1) / 2;        // 0 se n tak ka poora sum
+
+    for (i = 0; i < n; i++)
+    {
+        s = s + a[i];         // array ke numbers ka sum
+    }
+    return(t - s);            // jo kam hai wahi missing number hai
+}
+
+*/

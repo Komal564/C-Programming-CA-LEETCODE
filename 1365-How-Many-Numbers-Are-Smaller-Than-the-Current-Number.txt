@@ -1,0 +1,45 @@
+/*
+Problem 6: How Many Numbers Are Smaller
+Than the Current Number
+
+LeetCode Number: 1365
+Difficulty: Easy
+
+Problem Sol. Link:
+https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/submissions/2204252363/
+
+Problem Statement:
+For each array element, count how many
+other elements are smaller than it.
+
+C Concepts:
+Arrays, Nested Loops
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int b[500];                     // array, function ke bahar
+
+int* smallerNumbersThanCurrent(int* a, int n, int* returnSize)
+{
+    int i, j, c;
+
+    *returnSize = n;
+
+    for (i = 0; i < n; i++)
+    {
+        c = 0;
+        for (j = 0; j < n; j++)
+        {
+            if (a[j] < a[i])
+                c++;            // a[i] se chhota mila
+        }
+        b[i] = c;
+    }
+    return(b);
+}
+
+*/

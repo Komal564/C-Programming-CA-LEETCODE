@@ -1,0 +1,38 @@
+/*
+Problem 8: Concatenation of Array
+LeetCode Number: 1929
+Difficulty: Easy
+
+Problem Sol. Link:
+https://leetcode.com/problems/concatenation-of-array/submissions/2204254623/
+
+Problem Statement:
+Given an array, create a new array
+containing the original array twice.
+
+C Concepts:
+Arrays, Loops
+
+Language: C
+Status: Accepted
+
+-------------------------------
+SOLUTION:
+
+int b[2000];                    // answer array, function ke bahar
+
+int* getConcatenation(int* a, int n, int* returnSize)
+{
+    int i;
+
+    *returnSize = 2 * n;
+
+    for (i = 0; i < n; i++)
+    {
+        b[i] = a[i];            // pehli baar
+        b[i + n] = a[i];        // doosri baar
+    }
+    return(b);
+}
+
+*/
